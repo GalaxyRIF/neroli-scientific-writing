@@ -101,9 +101,11 @@ Prefer mathematical symbols to prose inside a figure. Use coordinates, vector ar
 
 ## 4. Revise language in the chosen voice
 
+**Remove all defensive language.** State the claim, reasoning and scope directly. Delete anticipatory rebuttals, self-protective disclaimers and imagined-reader warnings such as "X is Y, but this does not mean that Z" or "this should not be interpreted as". Delete a caveat that adds no scientific content; express a necessary condition, limitation or open question as a direct factual statement at its relevant place. Apply this throughout titles, abstracts, introductions, proofs, discussions and captions, including inherited prose. Preserve exact hypotheses, quantifiers and claim status through precise statements. See [references/language-and-rhythm.md](references/language-and-rhythm.md) for examples.
+
 Read [references/language-and-rhythm.md](references/language-and-rhythm.md) for sentence-level decisions. Prefer direct statements, concrete subjects and informative verbs. Retain technically necessary terminology, an intentional contrast, and a justified strong statement.
 
-In mathematical physics, explain which physical expectation a theorem supports or rules out, and make a substantive connection between fields visible. Preserve justified words such as "disprove" instead of automatically weakening them. Keep the exact logical direction and scope: disproving a proposed classification criterion does not disprove universality itself. A discussion may close with the author's supplied belief or hope, clearly separated from proved results; do not invent a personal conviction.
+In mathematical physics, explain which physical expectation a theorem supports or rules out, and make a substantive connection between fields visible. Preserve justified words such as "disprove" instead of automatically weakening them. State the exact classification criterion refuted and the model class covered. A discussion may close with the author's supplied belief or hope, clearly separated from proved results; do not invent a personal conviction.
 
 Remove repetitive promotion, empty transitions, needless nominalisations, and explanations that merely repeat a displayed formula. Do not use a forbidden-word list or replace every long sentence with short ones. Avoid substituting elegant synonyms for the same mathematical object.
 
@@ -140,6 +142,8 @@ Compare the revision with the source, not just with how fluent the revision soun
 11. Are result-heading brackets reserved for external attribution, definitions free of descriptive heading brackets, captions concise, and overview tables consistent with the definitions and validity claims below them? Have faithful-translation details, author comments, retained source passages and explicit section exclusions been respected?
 
 12. Are the title and abstract concise, easy to read and forceful, without unnecessary technical qualifiers? Has the author-selected title been preserved unless a change was explicitly authorised?
+
+13. Has all defensive language been removed throughout the edited scope, with necessary hypotheses, scope and open questions stated directly?
 
 Check touched LaTeX cross-references or compile when the source and suitable tools are available and the change warrants it. Report only checks actually performed. A successful compile does not verify mathematics.
 

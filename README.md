@@ -8,6 +8,8 @@ This public package contains only paper-writing logic, language and style. It in
 
 ## What it does
 
+Remove all defensive language throughout the manuscript. State results, hypotheses and scope directly; delete anticipatory rebuttals and disclaimers such as "X is Y, but this does not mean Z". Express substantive limitations and open questions plainly where relevant.
+
 The default is a substantive revision of the supplied passage. The editor first reconstructs the scientific claim, then improves the sequence of ideas, revises the language, and compares the result with the original. Explicit requests for a light edit or faithful translation take precedence.
 
 The central habits are concrete:

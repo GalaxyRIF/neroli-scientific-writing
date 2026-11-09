@@ -12,6 +12,20 @@ The goal is recognisable, direct scientific reasoning. The recommendations below
 
 An equation can be the grammatical continuation of a sentence. Use punctuation accordingly. Explain a new equation's role or a surprising cancellation when that interpretation helps; do not add a verbal duplicate to every display.
 
+## Remove defensive language
+
+This is an explicit author preference. Remove all prose whose purpose is to anticipate objections, deny an imagined interpretation or protect the author from a hypothetical overreading. Typical forms include "X is Y, but this does not mean that Z", "we do not claim that", "this should not be interpreted as", and "it is important to stress that this does not". Identify the rhetorical function across Chinese and English, including paraphrases.
+
+State the actual result and its domain directly. Delete an empty qualification. When a qualification carries essential information, incorporate it into the statement's hypotheses or state the remaining question plainly where it matters. Avoid appending a list of things the result does not establish. Keep mathematical negations, counterexamples, failed implications and contrasts that perform an actual step in the argument, with their precise content.
+
+Examples:
+- "该定理适用于有限图，但不代表它可以用于无限图。" -> "该定理适用于有限图。" If the extension is a substantive open problem discussed in the passage, add: "向无限图的推广仍是一个开放问题。"
+- "The simulations support the conjecture, but this does not mean that they prove it." -> "The simulations support the conjecture."
+- "We prove convergence, but we do not claim that the rate is uniform in the parameter." -> "For each fixed parameter, the sequence converges." State the known rate or its parameter dependence directly when supplied and relevant.
+- A proved counterexample to an implication should state the counterexample and the failed implication directly.
+
+Use only facts and claim status established by the source. During final review, examine each caveat and contrast: keep its scientific content in direct form and remove the defensive framing.
+
 ## Calibrate density
 
 Put detail at the point of difficulty. A delicate construction may need a substantial paragraph and several equations. An immediate consequence may need one sentence. Sentence length, paragraph length and proof length should vary with the logical work.
