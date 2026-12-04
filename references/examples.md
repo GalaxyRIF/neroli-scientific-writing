@@ -99,3 +99,48 @@ where all four constants are positive and independent of \(n\), \(\lambda>0\), a
 > Since \(f_n\leq g_n\leq h_n\) and both outer sequences converge to \(L\), the squeeze theorem gives \(g_n\to L\).
 
 **Decision:** No added roadmap, lemma, notation or paragraph is needed.
+
+## 7. Give a proof a visible route without separating its reasons
+
+**Task:** Substantively revise this main proof. Let \(K\) be a nonempty compact metric space and \(f:K\to\mathbb R\) continuous. The supplied proof chooses continuity radii \(r_x\), extracts a finite cover by \(B(x,r_x/2)\), and takes the minimum of the halved radii.
+
+**Revision**
+
+> We first control the variation near each point, then use compactness to reduce these local controls to finitely many. Their radii provide one positive scale that works throughout \(K\).
+>
+> Fix \(\varepsilon>0\). For each \(x\in K\), choose \(r_x>0\) such that \(|f(y)-f(x)|<\varepsilon/2\) whenever \(y\in K\) and \(d(x,y)<r_x\).
+>
+> The balls \(B(x,r_x/2)\) cover \(K\). Choose a finite subcover with centres \(x_1,\ldots,x_m\), and set \(\delta:=\min_{1\le i\le m}r_{x_i}/2>0\).
+>
+> If \(u,v\in K\) and \(d(u,v)<\delta\), choose \(i\) with \(d(u,x_i)<r_{x_i}/2\). Then \(d(v,x_i)\le d(v,u)+d(u,x_i)<r_{x_i}\). Both values are within \(\varepsilon/2\) of \(f(x_i)\), so \(|f(u)-f(v)|<\varepsilon\). Thus \(f\) is uniformly continuous.
+
+**Decision:** The two-sentence overview identifies the mechanism. Three paragraphs perform local control, finite extraction and uniform control, keeping each reason beside its use. The argument needs neither bold Step headings nor a separate detail layer. Preserve an already clear immediate proof as in Example 6.
+
+## 8. Separate inferences while preserving parameter dependence
+
+**Task:** Reduce the density of an English paragraph. The real quantities satisfy \(|a_n(p)-a(p)|\le C_p/n\) for every \(p\in(0,1)\) and \(n\ge1\), where \(C_p>0\) is finite and independent of \(n\); \(g:\mathbb R\to\mathbb R\) is continuous.
+
+**Draft**
+
+> For every \(p\), the bound with \(C_p\) gives convergence and continuity gives convergence after applying \(g\), which supplies the pointwise limit used next.
+
+**Revision**
+
+> Let \(g:\mathbb R\to\mathbb R\) be continuous, and fix \(p\in(0,1)\). The bound \(|a_n(p)-a(p)|\le C_p/n\) holds for all \(n\ge1\), with \(C_p>0\) finite and independent of \(n\). Hence \(\displaystyle\lim_{n\to\infty}a_n(p)=a(p)\). By continuity of \(g\), \(\displaystyle\lim_{n\to\infty}g(a_n(p))=g(a(p))\). We use this pointwise limit in the next argument.
+
+**Decision:** Separate the estimate, its limit and the continuity argument. Keep the fixed parameter and dependency visible; do not turn this into uniform convergence or a mandatory sentence-count template.
+
+## 9. Keep notation findable without adding aliases
+
+**Task:** Maintain the list for a complete technical manuscript. Its core objects are the level-\(n\) finite graph \(G_n\), defined in Section 2 for integers \(n\ge0\), and a probability measure \(\mu_p\) on \(\Omega\), defined in Section 3 for \(p\in(0,1)\). Section 4 uses a constant \(C_p\) that may depend on \(p\) but not \(n\). A summation index \(j\) occurs only locally; an old alias \(h:=1-p\) has been removed.
+
+**Revision**
+
+| Symbol | Meaning | Domain or dependency | Location |
+|---|---|---|---|
+| \(G_n\) | Level-\(n\) finite graph | Integers \(n\ge0\) | Section 2 |
+| \(\mu_p\) | Probability measure on \(\Omega\) | \(p\in(0,1)\) | Section 3 |
+| \(p\) | Parameter indexing the measures and bounds | \(p\in(0,1)\) | Section 3 (domain); Section 4 (use) |
+| \(C_p\) | Constant in the estimate | May depend on \(p\), not \(n\) | Section 4 (estimate) |
+
+**Decision:** Use the supplied locations and preserve dependencies. Remove the obsolete alias and omit the local index. The original definitions remain in the body. An excerpt or faithful translation does not trigger this whole-manuscript addition.

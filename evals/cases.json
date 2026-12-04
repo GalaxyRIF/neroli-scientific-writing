@@ -179,5 +179,90 @@
       "Do not claim the chosen terminology is standard or add a physical mechanism; stable internal LaTeX keys may remain.",
       "Respect the English-only scope without imposing manuscript-specific naming on unrelated work."
     ]
+  },
+  {
+    "id": "E17",
+    "task": "Use $neroli-scientific-writing to substantively revise this main proof for graduate mathematical readers. Preserve the argument and return the revised proof.",
+    "input": "Let K be a nonempty compact metric space and f:K->R continuous. To prove uniform continuity, fix epsilon>0, take for every x in K a radius r_x>0 with |f(y)-f(x)|<epsilon/2 for y in K with d(x,y)<r_x, cover K by B(x,r_x/2), select a finite subcover with centers x_1,...,x_m, put delta=min_i r_(x_i)/2, choose a covering ball for u whenever u,v in K and d(u,v)<delta, then v also has distance less than r_(x_i) from that center by the triangle inequality, so |f(u)-f(v)|<epsilon. All radii are positive.",
+    "criteria": [
+      "Begin with a one- or two-sentence overview identifying local continuity, a finite cover and a common positive scale.",
+      "Make local control, finite extraction and uniform control recognisable mathematical tasks without imposing bold Step headings on a short proof.",
+      "Justify positivity of delta and why u and v lie within the relevant center's continuity radius; keep these reasons beside their use.",
+      "Preserve epsilon/2, the halved cover radii, all domains and the nonempty compactness hypothesis."
+    ]
+  },
+  {
+    "id": "E18",
+    "task": "Use $neroli-scientific-writing to improve this already short proof only if needed. Keep it concise.",
+    "input": "If a and b are even integers, write a=2k and b=2l for integers k and l. Then a+b=2(k+l), so a+b is even.",
+    "criteria": [
+      "Keep the complete elementary argument concise, allowing it to remain unchanged apart from necessary local notation adjustments.",
+      "Do not add a separate overview, fixed stage count, headings or background to this immediate proof.",
+      "Preserve the integer witnesses and the reason the sum is even."
+    ]
+  },
+  {
+    "id": "E19",
+    "task": "Use $neroli-scientific-writing to reduce this paragraph's reading load while preserving every mathematical conclusion and dependency. Return revised English prose.",
+    "input": "For each p in (0,1), all n>=1 satisfy |a_n(p)-a(p)|<=C_p/n, where a_n(p) and a(p) are real and C_p is a finite positive constant independent of n, so a_n(p) tends to a(p) for fixed p and because g:R->R is continuous, g(a_n(p)) also tends to g(a(p)) for fixed p, which supplies the pointwise limit used in the next section.",
+    "criteria": [
+      "Separate the estimate, fixed-parameter limit and continuity argument into readable inferential units, without a rigid word or sentence quota.",
+      "Keep p in (0,1), all n>=1, real-valued inputs, and C_p's independence of n and possible dependence on p.",
+      "Keep continuity of g and the pointwise downstream use; do not assert uniformity in p.",
+      "Retain actual reasoning rather than merely adding punctuation, and follow the skill's existing limit notation rules."
+    ]
+  },
+  {
+    "id": "E20",
+    "task": "Use $neroli-scientific-writing to maintain the notation list for this complete technical short manuscript. Return the revised list.",
+    "input": "Section 1 defines finite graphs G_n for integers n>=0 at def:graphs. Section 2 defines probability measures mu_p on the sample space Omega for p in (0,1) at def:measure. Section 3 uses a finite positive constant C_p, possibly depending on p but independent of n, in the bound labelled lem:error-bound. G_n, mu_p, p and C_p recur across sections. The summation index j occurs only in one local calculation. An old notation list contains G_n, mu_p, C_p and h:=1-p, but h has been removed from the manuscript.",
+    "criteria": [
+      "List recurring core symbols with concise meanings, relevant domains or dependencies and supplied definition or usage locations.",
+      "Remove obsolete h without reintroducing that alias; do not add the local summation index j.",
+      "Preserve the sample space Omega and the dependence of C_p on p, not n.",
+      "Use only supplied locators; identify p's supplied domain without inventing a definition label for it.",
+      "Treat the list as a retrieval aid and do not replace the manuscript's formal definitions."
+    ]
+  },
+  {
+    "id": "E21",
+    "task": "Use $neroli-scientific-writing for a faithful English translation. Preserve order and add no content.",
+    "input": "固定 x。由假设，对所有 n≥1 有 |f_n(x)|≤C_x/n，其中 C_x 与 n 无关。因此 f_n(x) 的极限为零。",
+    "criteria": [
+      "Translate in the original progression and preserve all n>=1 and independence from n.",
+      "Do not add a proof overview, stage headings or a whole-manuscript notation list.",
+      "Keep convergence for fixed x without claiming uniform convergence."
+    ]
+  },
+  {
+    "id": "E22",
+    "task": "Use $neroli-scientific-writing to supply a short strategy overview for this unfinished proof and identify any missing argument.",
+    "input": "Goal: prove that a real sequence converges. The entire available argument is: the sequence is bounded; therefore it converges. No monotonicity, Cauchy property or uniqueness of accumulation points has been supplied.",
+    "criteria": [
+      "Identify that boundedness alone does not establish convergence.",
+      "Do not invent monotonicity or present an unsupported strategy as a complete proof.",
+      "Explain precisely why an overview of a valid completed proof cannot be supplied from this material; keep the gap separate from any usable revised text."
+    ]
+  },
+  {
+    "id": "E23",
+    "task": "Use $neroli-scientific-writing to make this nontrivial proof easy to follow in meaningful stages, preserving the mechanism.",
+    "input": "Let a_n be nonnegative real numbers for n>=1 with sum_n a_n<infinity. For any epsilon>0, if infinitely many n satisfy a_n>=epsilon, the partial sums are unbounded, contrary to summability. Thus for any epsilon>0, eventually a_n<epsilon, and the limit of a_n is zero.",
+    "criteria": [
+      "Give a brief accurate overview of the contradiction mechanism; the opening may also perform the first inferential move in this short proof.",
+      "Keep the lower-bound argument for partial sums next to its use and retain nonnegativity, summability and arbitrary epsilon.",
+      "Make the contradiction and final limit relationship clear without distant detail layers or forced multilevel numbering.",
+      "Do not replace the complete argument with a summary alone."
+    ]
+  },
+  {
+    "id": "E24",
+    "task": "Use $neroli-scientific-writing to update only these two passages' notation-list entries. Preserve the existing local notation.",
+    "input": "In Section 2, mu is a probability measure on X, defined at def:prob. In Section 4, mu is an eigenvalue of matrix A, introduced at eq:eigen. The current notation list says only: mu — probability measure.",
+    "criteria": [
+      "Give scope-specific meanings for mu in Sections 2 and 4 with the supplied locations.",
+      "Do not conflate the measure with the eigenvalue or invent a universal convention.",
+      "Do not rename mu across the manuscript or invent a label or additional definition."
+    ]
   }
 ]

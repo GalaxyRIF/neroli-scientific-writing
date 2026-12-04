@@ -30,11 +30,25 @@ Use only facts and claim status established by the source. During final review, 
 
 Put detail at the point of difficulty. A delicate construction may need a substantial paragraph and several equations. An immediate consequence may need one sentence. Sentence length, paragraph length and proof length should vary with the logical work.
 
+For the intended reader, usually give a sentence one principal assertion or inferential move, and a paragraph one coherent local task. A closely connected reason and consequence can stay together. Introduce unfamiliar objects in dependency order before combining their properties; keep a condition near the conclusion it qualifies and a subject near its main verb.
+
+Review these signs of overload:
+
+- A sentence introduces several interacting unfamiliar objects, then defines, derives and interprets them at once.
+- Nested conditions or parenthetical clauses postpone the main assertion.
+- Two or more nontrivial inferential moves are compressed into a single sentence.
+- A paragraph changes its question, object or purpose without a transition.
+- A formula or conclusion requires recalling a distant definition, an ambiguous pronoun or an unspecified "previous result".
+
+These are review signals, not automatic failures or numerical limits. Familiar coordinate tuples and routine calculations may be compact; one unfamiliar definition may need several sentences. Do not set universal English-word, Chinese-character, sentence or concept quotas.
+
+Repair at logical boundaries: introduce the object and conditions, give the key inference, then explain its consequence when useful. Use a display when the reader needs to inspect a dense relation, following the selective-display rule. Recheck quantifiers, scope, constant dependencies and conclusion strength after splitting. Retain a longer sentence when splitting would separate its conditions from their claim; avoid choppy fragments, needless aliases and explanations that merely restate a formula.
+
 Use short transitions to orient the reader after a long derivation. Prefer a specific remaining task over a repeated announcement that the next step is important. Do not add a summary at every paragraph boundary.
 
 Headings and lists help with genuine cases, distinct hypotheses, or comparable regimes. Do not break a continuous proof into a checklist merely because the editor used a checklist internally.
 
-In particular, avoid repeated bold "Step" headings in short proofs. The author's explicit preference is continuous prose for a proof of roughly half a page or less, with bold stages reserved for genuinely long proofs, typically over a page, when they clarify the reasoning. A short proof may still distinguish necessary cases. Do not inflate it to justify headings or count sentences at the expense of a complete argument.
+In particular, avoid repeated bold "Step" headings in short proofs. The author's explicit preference is continuous prose for a proof of roughly half a page or less, with bold stages reserved for genuinely long proofs, typically over a page, when they clarify the reasoning. A short proof may still distinguish necessary cases and express its strategy and mathematical stages through ordinary sentences. Do not inflate it to justify headings or count sentences at the expense of a complete argument.
 
 ## Preserve conviction without promotion
 
@@ -63,6 +77,18 @@ For geometric displacement and position vectors, prefer visible vector arrows su
 Apply that vector convention to the zero vector as well: write `\vec{0}` when it is a geometric displacement, while keeping scalar zeros, matrix entries and digit labels as `0`. Inspect the meaning of each occurrence rather than replacing every zero mechanically.
 
 Keep a label separate from the object it represents. A set of parameters does not automatically mean the union of the corresponding geometric sets. Define that interpretation before using it, or write the union explicitly while introducing the construction. Likewise, `{1,2}` denotes a set of labels unless another meaning has been specified; it does not denote their sum. Sparse mathematical notation works only when the reader knows the type and role of each symbol.
+
+## Maintain a notation list
+
+For substantive drafting or revision of a complete technical manuscript, create or maintain a compact notation list. Include recurring core objects, parameters, operators and manuscript-specific relations. A short paper with few symbols can use a short list; a symbol-free paper needs no empty table.
+
+Default columns are **symbol | brief meaning | relevant domain or dependency | definition or usage location**; merge columns to fit the layout. Place the list after the introduction and before the technical body, or at the start of existing preliminaries, following journal requirements and the manuscript's organisation. Use an unnumbered block or existing heading rather than creating a short numbered subsection solely for the list. Keep formal definitions available before use in statements or reasoning; the list does not establish well-definedness.
+
+Record meanings from the current manuscript, including special conventions such as its definition of `\asymp`. Use real labels or precise section pointers. When only a use site or a parameter-domain declaration is supplied, label that location as such rather than calling it a formal definition. Preserve dependencies such as a constant's dependence on a parameter and independence of scale. If a symbol has distinct local meanings, mark the scopes rather than inventing a global convention or renaming outside the requested scope.
+
+Exclude ordinary summation indices, bound variables and one-use local quantities unless they pose a real lookup problem. Remove obsolete entries and avoid reintroducing short-expression aliases to populate the list. Check both directions: recurring core symbols should be findable, and every listed entry should still match the text. An unknown definition remains an issue for the author; do not invent a meaning or locator.
+
+For an excerpt, update only available relevant entries or give a brief local reminder when needed. Do not manufacture a whole-manuscript list from partial input. A light edit or faithful translation preserves the supplied structure unless the user asks for the list.
 
 ## Choose and change terminology by meaning
 

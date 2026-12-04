@@ -17,6 +17,9 @@ The central habits are concrete:
 - Explain what the existing approach fails to establish before introducing another tool.
 - Give definitions and formulas a purpose in the argument.
 - Put explanation where the reasoning is difficult; leave immediate arguments short.
+- Begin main or otherwise nontrivial proofs with a one- or two-sentence strategy overview and organise them into understandable mathematical stages, keeping essential reasons local. Short proofs can use continuous prose; light edits and faithful translations preserve their scope.
+- Calibrate sentence and paragraph density to the intended reader: introduce unfamiliar objects before combining them, keep conditions close to their claims, and separate nontrivial inferences without fixed word or concept quotas.
+- For a complete technical manuscript under substantive revision, maintain a compact notation list with meanings, domains or dependencies, and actual definition locations; preserve formal definitions and avoid unnecessary aliases.
 - Preserve the author's position while keeping proved, computed and conjectural claims distinct.
 - Avoid unnecessary abbreviation variables in mathematical proofs.
 - Follow the main theorem with a concrete worked calculation, showing how its quantities are evaluated and what the result means.

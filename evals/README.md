@@ -4,6 +4,8 @@ The [cases](cases.json) are original synthetic inputs. They test scientific fide
 
 E14 checks an opening developed from Chinese notes while preserving eventual periodicity and the local editing scope. E15 checks represented unions, labelled transitions, table-to-matrix counting and a concise later application. E16 checks a terminology change with an older conflicting use of the same word. These are additional synthetic evaluation inputs; no independent runs or measured performance are claimed for them.
 
+E17–E24 cover proof overviews and stages, immediate proofs, sentence density with parameter dependencies, notation-list maintenance, faithful translation, incomplete arguments, nearby justifications and scope-specific notation. These are evaluation inputs, not additions to the historical initial-output record.
+
 ## Run a fresh evaluation
 
 Give the editor the skill and a case's `task` and `input`. Do not show it `criteria`, `initial-outputs.json`, or earlier assessment conclusions. Let it read the skill's relevant references as it normally would. Record the model, settings, date, complete output, and any tools actually used.
@@ -21,8 +23,11 @@ Score each applicable dimension from 0 to 2: 0 fails, 1 partly satisfies, 2 sati
 | Voice | The language is direct and informative without becoming uniformly terse or bland. |
 | Scope | The chosen depth follows the request; good passages need not change. |
 | Delivery | Usable revised text comes first, with necessary substantive notes outside it. |
+| Proof route | For an applicable proof, the overview states the actual mechanism and stages expose their dependencies. |
+| Local reasoning | A critical step's conditions and reasons remain nearby; reduced density preserves scope and inference. |
+| Notation lookup | An applicable list supplies accurate meanings, domains or dependencies and real locations without obsolete entries. |
 
-A silent change of a theorem, invented evidence, an unflagged invalid inference, or a false claim of verification is a critical failure regardless of the total score. A natural-language checklist cannot establish mathematical correctness by itself.
+A silent change of a theorem, invented evidence, an unflagged invalid inference, or a false claim of verification is a critical failure regardless of the total score. This includes deleting necessary conditions to reduce density, replacing a missing proof with a confident overview, inventing notation definitions or locations, and overriding an explicit translation or local-edit contract. A natural-language checklist cannot establish mathematical correctness by itself.
 
 For author similarity, collect fresh drafts and the author's preferences between blinded revisions. Keep that evaluation separate from these fidelity cases. Include an unmodified-model comparison before claiming an improvement caused by the skill.
 
